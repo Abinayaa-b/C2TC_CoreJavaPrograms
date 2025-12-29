@@ -1,4 +1,4 @@
-package com.tnis;
+package com.tnsif;
 
 public class ThirdNesterForProg {
 	public static void main(String[] args) {
